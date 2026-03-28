@@ -1,4 +1,4 @@
-public class StarsTest {
+public class StarsTask {
     static void main() {
 //                SADE ULDUZLAR
 //*****

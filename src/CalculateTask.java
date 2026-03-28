@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class CalclateTaskClass {
+public class CalculateTask {
     public static void main() {
 
     }
