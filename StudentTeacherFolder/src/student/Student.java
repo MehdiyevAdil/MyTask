@@ -1,3 +1,5 @@
+package student;
+
 import java.math.BigDecimal;
 
 public class Student {
