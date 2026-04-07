@@ -8,6 +8,7 @@ public class Student {
     private Integer age;
     private BigDecimal scholarship;
 
+
     public Student() {
 
     }
@@ -49,5 +50,10 @@ public class Student {
 
     public void setScholarship(BigDecimal scholarship) {
         this.scholarship = scholarship;
+    }
+
+    @Override
+    public String toString() {
+        return name + " " + surname + " " + age + " " + scholarship;
     }
 }
