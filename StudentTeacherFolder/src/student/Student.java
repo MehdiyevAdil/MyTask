@@ -1,25 +1,28 @@
 package student;
 
+import java.io.Serializable;
 import java.math.BigDecimal;
 
-public class Student {
+public class Student implements Serializable {
+    private static final long serialVersionUID = 1L; // Serialization zamanı class uyğunluğunu yoxlayır
     private String name;
     private String surname;
-    private Integer age;
-    private BigDecimal scholarship;
+    private Integer age;//Null saxlayir waper class
+    private BigDecimal scholarship;//pul və maliyyə hesablamalarında yüksək dəqiqlik
 
 
+    //Constructors
     public Student() {
-
     }
-
-    public Student(String name, String surname, Integer age, BigDecimal scholarship) {
+    public Student(String name, String surnamename, Integer age, BigDecimal scholarship) {
         this.name = name;
-        this.surname = surname;
+        this.surname = surnamename;
         this.age = age;
         this.scholarship = scholarship;
     }
 
+
+    //Get Set
     public String getName() {
         return name;
     }
@@ -36,11 +39,11 @@ public class Student {
         this.surname = surname;
     }
 
-    public int getAge() {
+    public Integer getAge() {
         return age;
     }
 
-    public void setAge(int age) {
+    public void setAge(Integer age) {
         this.age = age;
     }
 
@@ -50,10 +53,5 @@ public class Student {
 
     public void setScholarship(BigDecimal scholarship) {
         this.scholarship = scholarship;
-    }
-
-    @Override
-    public String toString() {
-        return name + " " + surname + " " + age + " " + scholarship;
     }
 }

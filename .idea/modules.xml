@@ -5,7 +5,10 @@
       <module fileurl="file://$PROJECT_DIR$/04-Object/04-Object.iml" filepath="$PROJECT_DIR$/04-Object/04-Object.iml" />
       <module fileurl="file://$PROJECT_DIR$/05- Quiz/05- Quiz.iml" filepath="$PROJECT_DIR$/05- Quiz/05- Quiz.iml" />
       <module fileurl="file://$PROJECT_DIR$/06-Inheritance/06-Inheritance.iml" filepath="$PROJECT_DIR$/06-Inheritance/06-Inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/25-Exception/25-Exception.iml" filepath="$PROJECT_DIR$/25-Exception/25-Exception.iml" />
+      <module fileurl="file://$PROJECT_DIR$/27-Enum and File/27-Enum and File.iml" filepath="$PROJECT_DIR$/27-Enum and File/27-Enum and File.iml" />
       <module fileurl="file://$PROJECT_DIR$/Azerconnect/Azerconnect.iml" filepath="$PROJECT_DIR$/Azerconnect/Azerconnect.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentTeacherFolder/Generic/Generic.iml" filepath="$PROJECT_DIR$/StudentTeacherFolder/Generic/Generic.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lesson1.iml" filepath="$PROJECT_DIR$/Lesson1.iml" />
       <module fileurl="file://$PROJECT_DIR$/StudentTeacherFolder/StudentTeacherFolder.iml" filepath="$PROJECT_DIR$/StudentTeacherFolder/StudentTeacherFolder.iml" />
     </modules>
